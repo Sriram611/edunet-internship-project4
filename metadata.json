@@ -1,0 +1,5 @@
+{
+  "name": "FitAI: Student Health Companion",
+  "description": "AI-powered personalized workout and diet planner tailored for students, considering budget, cultural habits, and available resources.",
+  "requestFramePermissions": []
+}
